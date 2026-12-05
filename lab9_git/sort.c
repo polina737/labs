@@ -1,5 +1,5 @@
-// comment 1
-// comment 2
+#include <stdio.h>
+
 void bubble_sort(int *a, int n) {
     for (int i = 0; i < n - 1; i++)
         for (int j = 0; j < n - 1 - i; j++)
@@ -8,4 +8,10 @@ void bubble_sort(int *a, int n) {
                 a[j] = a[j + 1];
                 a[j + 1] = t;
             }
+}
+
+int main() {
+    int a[] = {4, 2, 0};
+    bubble_sort(a, 3);
+    return 0;
 }
