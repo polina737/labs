@@ -22,7 +22,6 @@ git config --global core.editor notepad
 git config --global alias.lol "log --oneline --graph --all"
 ```
 
-📸 **Скриншот: git config --global --list**
 
 ![git config](report_img/1.png)
 
@@ -45,7 +44,6 @@ cd lab9_git
 
 Команда: `git status`
 
-📸 **Скриншот: git status**
 
 ![step 1](report_img/2.png)
 
@@ -55,7 +53,6 @@ cd lab9_git
 
 Команда: `git log`
 
-📸 **Скриншот: git log**
 
 ![step 2](report_img/3.png)
 
@@ -69,7 +66,6 @@ cd lab9_git
 
 Команда: `git status`
 
-📸 **Скриншот: git status после создания sort.c**
 
 ![step 4](report_img/4.png)
 
@@ -83,7 +79,6 @@ cd lab9_git
 
 Команда: `git status`
 
-📸 **Скриншот: git status после git add**
 
 ![step 6](report_img/5.png)
 
@@ -97,7 +92,6 @@ cd lab9_git
 
 Команда: `git status`
 
-📸 **Скриншот: git status после коммита**
 
 ![step 8](report_img/6.png)
 
@@ -111,7 +105,6 @@ cd lab9_git
 
 Команда: `git status`
 
-📸 **Скриншот: git status после правки файла**
 
 ![step 10](report_img/7.png)
 
@@ -125,7 +118,6 @@ cd lab9_git
 
 Команда: `git status`
 
-📸 **Скриншот: git status после git add**
 
 ![step 12](report_img/8.png)
 
@@ -143,7 +135,6 @@ cd lab9_git
 
 Команды: `git status`, `git log`
 
-📸 **Скриншот: git status и git log**
 
 ![step 15](report_img/9.png)
 
@@ -172,7 +163,6 @@ git commit -m "Add comment 2"
 
 Команда: `git branch`
 
-📸 **Скриншот: git branch**
 
 ![branch 2](report_img/10.png)
 
@@ -184,7 +174,6 @@ git commit -m "Add comment 2"
 
 ### 4. Как изменяется вывод git status при переключении между master и новой веткой?
 
-📸 **Скриншот: git status на mybranch**
 
 ![branch 4a](report_img/11.png)
 
@@ -207,7 +196,6 @@ git commit -m "Add file1.txt"
 
 ### 8. Используйте git log --oneline --graph, чтобы увидеть, что ветка указывает на новый коммит
 
-📸 **Скриншот: git log --oneline --graph**
 
 ![branch 8](report_img/12.png)
 
@@ -219,7 +207,6 @@ git commit -m "Add file1.txt"
 
 ### 10. Используйте git log --oneline --graph, что изменилось?
 
-📸 **Скриншот: git log --oneline --graph на main**
 
 ![branch 10](report_img/13.png)
 
@@ -234,7 +221,6 @@ git commit -m "Add file2.txt"
 
 ### 12. Используйте git log --oneline --graph --all
 
-📸 **Скриншот: git log --oneline --graph --all**
 
 ![branch 12](report_img/14.png)
 
@@ -248,7 +234,6 @@ git commit -m "Add file2.txt"
 
 Команда: `dir`
 
-📸 **Скриншот: dir на mybranch**
 
 ![branch 14](report_img/15.png)
 
@@ -258,7 +243,6 @@ git commit -m "Add file2.txt"
 
 Команда: `git diff mybranch main`
 
-📸 **Скриншот: git diff mybranch main**
 
 ![branch 15](report_img/16.png)
 
@@ -281,7 +265,6 @@ git switch main
 git push
 ```
 
-📸 **Скриншот: GitHub, список веток**
 
 ![branch 17](report_img/17.png)
 
@@ -305,7 +288,6 @@ git push
 
 Команда: `git diff`
 
-📸 **Скриншот: git diff**
 
 ![o4 3](report_img/18.png)
 
@@ -315,7 +297,6 @@ git push
 
 Команда: `git diff --staged`
 
-📸 **Скриншот: git diff --staged**
 
 ![o4 4](report_img/19.png)
 
@@ -327,7 +308,6 @@ git push
 
 ### 6. Что вам говорит git diff?
 
-📸 **Скриншот: git diff**
 
 ![o4 6](report_img/20_20.png)
 
@@ -335,7 +315,6 @@ git push
 
 ### 7. Что вам говорит git diff --staged?
 
-📸 **Скриншот: git diff --staged**
 
 ![o4 7](report_img/22.png)
 
@@ -347,7 +326,6 @@ git push
 
 ### 9. Что вам говорит git diff?
 
-📸 **Скриншот: git diff**
 
 ![o4 9](report_img/21.png)
 
@@ -355,7 +333,6 @@ git push
 
 ### 10. Что вам говорит git diff --staged?
 
-📸 **Скриншот: git diff --staged**
 
 ![o4 10](report_img/22.png)
 
@@ -367,7 +344,6 @@ git push
 
 ### 12. Запустите git status и обратите внимание, что sort.c присутствует дважды
 
-📸 **Скриншот: git status**
 
 ![o4 12](report_img/23.png)
 
@@ -379,7 +355,6 @@ git push
 
 ### 14. Что вам теперь говорит git status?
 
-📸 **Скриншот: git status**
 
 ![o4 14](report_img/24.png)
 
@@ -396,7 +371,6 @@ git commit -m "Add main to sort.c"
 
 Команда: `git log --oneline --graph`
 
-📸 **Скриншот: git log --oneline --graph**
 
 ![o4 16](report_img/25.png)
 
@@ -410,7 +384,6 @@ git commit -m "Add main to sort.c"
 
 Команда: `type sort.c`
 
-📸 **Скриншот: содержимое sort.c**
 
 ![o4 18](report_img/26.png)
 
@@ -418,7 +391,6 @@ git commit -m "Add main to sort.c"
 
 ### 19. Что нам говорит git status?
 
-📸 **Скриншот: git status**
 
 ![o4 19](report_img/27.png)
 
@@ -432,7 +404,6 @@ git commit -m "Add main to sort.c"
 
 Команда: `type sort.c`
 
-📸 **Скриншот: содержимое sort.c после restore**
 
 ![o4 21](report_img/28.png)
 
@@ -440,7 +411,6 @@ git commit -m "Add main to sort.c"
 
 ### 22. Что нам говорит git status?
 
-📸 **Скриншот: git status**
 
 ![o4 22](report_img/29.png)
 
@@ -480,9 +450,8 @@ git commit -m "Add content to greeting.txt"
 
 ### 5. Каков вывод git status?
 
-📸 **Скриншот: git status**
 
-![ff 5]()
+![ff 5](report_img/a.png)
 
 `On branch feature/uppercase`, рабочее дерево чистое.
 
@@ -499,15 +468,13 @@ git commit -m "Uppercase greeting"
 
 ### 8. Каков вывод git branch?
 
-📸 **Скриншот: git branch**
 
 ![ff 8](report_img/30.png)
 
-Видны ветки `feature/uppercase` (текущая), `main` и `mybranch`.
+Видны ветки `feature/uppercase`, `main` и `mybranch`.
 
 ### 9. Каков вывод git log --oneline --graph --all
 
-📸 **Скриншот: git log --oneline --graph --all**
 
 ![ff 9](report_img/31.png)
 
@@ -519,9 +486,8 @@ git commit -m "Uppercase greeting"
 
 ### 11. Используйте cat, чтобы увидеть содержимое файла greeting.txt
 
-Команда: `type greeting.txt` (аналог `cat` в PowerShell)
+Команда: `type greeting.txt`
 
-📸 **Скриншот: содержимое greeting.txt на main**
 
 ![ff 11](report_img/32.png)
 
@@ -531,7 +497,6 @@ git commit -m "Uppercase greeting"
 
 Команда: `git diff main feature/uppercase`
 
-📸 **Скриншот: git diff main feature/uppercase**
 
 ![ff 12](report_img/33.png)
 
@@ -541,7 +506,6 @@ git commit -m "Uppercase greeting"
 
 Команда: `git merge feature/uppercase`
 
-📸 **Скриншот: git merge (видно Fast-forward)**
 
 ![ff 13](report_img/34.png)
 
@@ -551,7 +515,6 @@ git commit -m "Uppercase greeting"
 
 Команда: `type greeting.txt`
 
-📸 **Скриншот: содержимое greeting.txt после слияния**
 
 ![ff 14](report_img/35.png)
 
@@ -565,9 +528,8 @@ git commit -m "Uppercase greeting"
 
 Команда: `git merge mybranch -m "Merge mybranch"`
 
-📸 **Скриншот: git merge mybranch**
 
-![ff 16]()
+![ff 16](report_img/b.png)
 
 Здесь Git создал отдельный коммит слияния (стратегия `ort`), а не fast-forward, потому что ветки разошлись: в каждой были свои коммиты. Конфликтов не было, так как ветки меняли разные файлы.
 
@@ -575,7 +537,7 @@ git commit -m "Uppercase greeting"
 
 📸 **Скриншот: git log --oneline --graph --all**
 
-![ff 17]()
+![ff 17](report_img/c.png)
 
 Виден коммит слияния `Merge mybranch` с двумя родителями.
 
@@ -624,7 +586,6 @@ git commit -m "Add indispensable truth"
 
 ### 6. Каков вывод git log --oneline --graph --all
 
-📸 **Скриншот: git log --oneline --graph --all**
 
 ![c1 6]()
 
@@ -634,7 +595,6 @@ git commit -m "Add indispensable truth"
 
 Команда: `git merge branch1`
 
-📸 **Скриншот: git merge branch1 (CONFLICT)**
 
 ![c1 7](report_img/38.png)
 
@@ -642,7 +602,6 @@ Git сообщил `CONFLICT (add/add)` и `Automatic merge failed`: в обеи
 
 ### 8. Что показывает git status?
 
-📸 **Скриншот: git status во время конфликта**
 
 ![c1 8](report_img/39.png)
 
@@ -650,13 +609,11 @@ Git сообщил `CONFLICT (add/add)` и `Automatic merge failed`: в обеи
 
 ### 9. Посмотреть содержимое file.txt и исправить конфликт
 
-📸 **Скриншот: file.txt с маркерами конфликта**
 
 ![c1 9a](report_img/40_1.png)
 
 Маркер `<<<<<<< HEAD` отмечает версию из `main`, `>>>>>>> branch1` отмечает версию из `branch1`, между ними `=======`. В VS Code выбрала вариант «Принять оба изменения» и сохранила файл.
 
-📸 **Скриншот: file.txt после исправления**
 
 ![c1 9b](report_img/40_2.png)
 
@@ -669,7 +626,6 @@ git commit -m "Resolve conflict in file.txt"
 
 ### 10. Что показывает git log --oneline --graph?
 
-📸 **Скриншот: git log --oneline --graph**
 
 ![c1 10](report_img/41.png)
 
@@ -726,7 +682,6 @@ git commit -m "Mergesort lefty"
 
 ### 8. Что показывает git log --oneline --graph?
 
-📸 **Скриншот: git log --oneline --graph --all**
 
 ![c2 8](report_img/42.png)
 
@@ -734,7 +689,6 @@ git commit -m "Mergesort lefty"
 
 ### 9. Что показывает git branch?
 
-📸 **Скриншот: git branch**
 
 ![c2 9](report_img/43.png)
 
@@ -742,7 +696,6 @@ git commit -m "Mergesort lefty"
 
 Команда: `git merge Mergesort-Impl`
 
-📸 **Скриншот: git merge Mergesort-Impl (CONFLICT)**
 
 ![c2 10](report_img/44.png)
 
@@ -750,14 +703,12 @@ git commit -m "Mergesort lefty"
 
 ### 11. После исправления всех merge конфликтов запушить в master изменения
 
-📸 **Скриншот: mergesort.py с маркерами конфликта**
 
 ![c2 11a](report_img/45_1.png)
 ![c2 11_a](report_img/45_2.png)
 
 Во всех блоках конфликта выбрала одну и ту же версию, чтобы имена переменных не перемешались.
 
-📸 **Скриншот: mergesort.py после исправления**
 
 ![c2 11b](report_img/45_3.png)
 
@@ -768,8 +719,6 @@ git add mergesort.py
 git commit -m "Resolve mergesort conflict"
 git push
 ```
-
-📸 **Скриншот: git log --oneline --graph --all после слияния**
 
 ![c2 11c](report_img/46.png)
 
