@@ -308,11 +308,15 @@ git push
 
 ### 6. Что вам говорит git diff?
 
+📸 **Скриншот: git diff**
+
 ![o4 6](report_img/20_20.png)
 
 Пусто: рабочая папка совпадает с индексом.
 
 ### 7. Что вам говорит git diff --staged?
+
+📸 **Скриншот: git diff --staged**
 
 ![o4 7](report_img/22.png)
 
@@ -469,7 +473,7 @@ git commit -m "Uppercase greeting"
 
 ![ff 8](report_img/30.png)
 
-Видны ветки `feature/uppercase` (текущая), `main` и `mybranch`.
+Видны ветки `feature/uppercase`, `main` и `mybranch`.
 
 ### 9. Каков вывод git log --oneline --graph --all
 
@@ -484,7 +488,7 @@ git commit -m "Uppercase greeting"
 
 ### 11. Используйте cat, чтобы увидеть содержимое файла greeting.txt
 
-Команда: `type greeting.txt` (аналог `cat` в PowerShell)
+Команда: `type greeting.txt`
 
 
 ![ff 11](report_img/32.png)
@@ -717,6 +721,7 @@ git commit -m "Resolve mergesort conflict"
 git push
 ```
 
+📸 **Скриншот: git log --oneline --graph --all после слияния**
 
 ![c2 11c](report_img/46.png)
 
