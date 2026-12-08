@@ -308,7 +308,6 @@ git push
 
 ### 6. Что вам говорит git diff?
 
-📸 **Скриншот: git diff**
 
 ![o4 6](report_img/20_20.png)
 
@@ -316,7 +315,6 @@ git push
 
 ### 7. Что вам говорит git diff --staged?
 
-📸 **Скриншот: git diff --staged**
 
 ![o4 7](report_img/22.png)
 
@@ -588,7 +586,7 @@ git commit -m "Add indispensable truth"
 ### 6. Каков вывод git log --oneline --graph --all
 
 
-![c1 6]()
+![c1 6](report_img/d.png)
 
 В каждой ветке свой коммит, граф расходится развилкой.
 
@@ -720,8 +718,6 @@ git add mergesort.py
 git commit -m "Resolve mergesort conflict"
 git push
 ```
-
-📸 **Скриншот: git log --oneline --graph --all после слияния**
 
 ![c2 11c](report_img/46.png)
 
