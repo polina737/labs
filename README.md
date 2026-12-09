@@ -9,5 +9,4 @@
 - 💛 [Лабораторная 8](lab8/)
 - 💛 [Лабораторная 9 (Git)](lab9_git/)
 
-<img width="736" height="699" alt="dcc53403c5553b889f5fca7ad72357aa" src="https://github.com/user-attachments/assets/b0e91538-a95b-44ec-9499-a3fc5bc3d719" />
-
+<img width="736" height="736" alt="d3490549382fcb345cf508d52d62e625" src="https://github.com/user-attachments/assets/fb6cf454-8e15-415f-aa1e-aca14d17e995" />
